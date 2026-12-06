@@ -1,0 +1,9 @@
+{
+  "name": "shortcutai-site",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" },
+  "routes": [
+    { "pattern": "shortcutai.co", "custom_domain": true },
+    { "pattern": "www.shortcutai.co", "custom_domain": true }
+  ]
+}
