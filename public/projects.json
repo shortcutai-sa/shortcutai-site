@@ -163,5 +163,85 @@
     "لا تعطي موظفك كلمات سر أو أرقام بطاقات في المحادثة. وخلّ أي إرسال أو شراء يتم بموافقتك أنت بس."
    ]
   ]
+ },
+ {
+  "slug": "gta6-selfie",
+  "n": 3,
+  "date": "2026-12-06",
+  "icon": "image",
+  "title": "صورتك بستايل GTA 6: 5 برومبتات جاهزة",
+  "short": "حوّل صورتك لبوستر بستايل GTA 6 بدقيقة من جوالك، بـChatGPT أو Gemini.",
+  "lead": "الترند اللي مالي السوشال: الناس تحوّل صورها لشخصيات بستايل GTA 6. تقدر تسويها من جوالك ببلاش. هنا الخطوات و5 برومبتات جاهزة: لك، للكابلز، مع سيارتك، كولاج، وبوستر لمشروعك.",
+  "tags": [
+   "ترند AI",
+   "صور",
+   "ChatGPT",
+   "Gemini"
+  ],
+  "team": [
+   [
+    "image",
+    "صورتك",
+    "سيلفي بإضاءة حلوة ووجهك واضح"
+   ],
+   [
+    "chat",
+    "البرومبت",
+    "انسخه والصقه مثل ما هو"
+   ],
+   [
+    "sparkle",
+    "النتيجة",
+    "بوستر بستايل اللعبة خلال ثواني"
+   ]
+  ],
+  "needs": [
+   "تطبيق ChatGPT أو Gemini (المجاني يكفي، بس عدد الصور محدود باليوم).",
+   "صورة واضحة لوجهك: إضاءة حلوة، بدون نظارة شمسية، ووجهك قدام الكاميرا."
+  ],
+  "steps": [
+   [
+    "افتح التطبيق",
+    "افتح ChatGPT أو Gemini من جوالك."
+   ],
+   [
+    "ارفع صورتك",
+    "اضغط + وارفع صورة واضحة لوجهك."
+   ],
+   [
+    "الصق البرومبت",
+    "انسخ واحد من البرومبتات تحت والصقه مع الصورة، وأرسل."
+   ],
+   [
+    "عدّل لو تبي",
+    "ما عجبتك؟ قله: \"خلّ الوجه أقرب لصورتي\" أو غيّر المكان والألوان."
+   ]
+  ],
+  "blocks": [
+   [
+    "🕶️ صورتك (الأساسي)",
+    "Turn me into hand-painted GTA 6 style loading screen art, vertical 9:16 poster. Bold ink outlines and painterly cel shading, confident pose, palm-lined boulevard with modern Riyadh towers, hot pink and orange sunset with neon glow. Keep my exact face, facial features, beard, skin tone and clothing exactly the same. No logos, no game title, no text anywhere."
+   ],
+   [
+    "💑 للكابلز",
+    "Turn the two people in this photo into a GTA 6 style loading screen poster, vertical 9:16. Painterly cel shading and bold outlines, standing together by a classic convertible on a sunset beach road, palm trees, pink and orange sky. Keep both faces, features, skin tones and clothing exactly the same. No logos, no game title, no text anywhere."
+   ],
+   [
+    "🚗 مع سيارتك",
+    "Turn me and my car in this photo into GTA 6 style cover art, vertical 9:16. Keep the exact car model and color. Dramatic low angle, wet street reflecting neon lights at night, Riyadh skyline behind. Keep my exact face, facial features, beard, skin tone and clothing exactly the same. No logos, no game title, no text anywhere."
+   ],
+   [
+    "🧩 كولاج",
+    "Make a GTA 6 style loading screen collage, vertical 9:16, with 4 panels of me in different scenes: driving a sports car, on a rooftop at night, in a desert at sunset, and walking on a palm-lined boulevard. Painterly cel shading, bold outlines, vibrant sunset colors. Keep my exact face, facial features, beard, skin tone and clothing exactly the same. No logos, no game title, no text anywhere."
+   ],
+   [
+    "🏪 بوستر مشروعك",
+    "Turn me into GTA 6 style loading screen art as the owner of my business: [اكتب نوع مشروعك، مثلاً: كوفي، متجر عطور، صالون]. Standing proudly in front of the shop at sunset, vertical 9:16 poster, painterly cel shading and bold outlines. Add the shop name \"[اسم مشروعك]\" on the storefront sign only. Keep my exact face, features, skin tone and clothing. No game logos or game title."
+   ],
+   [
+    "⚠️ تنبيه مهم",
+    "لا تحط شعار اللعبة أو اسمها على الصورة. Rockstar تحذف الصور اللي فيها شعارها، فخلّ الستايل بس بدون أي شعار. ولا ترفع صورة أحد غيرك بدون إذنه."
+   ]
+  ]
  }
 ]
