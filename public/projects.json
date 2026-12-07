@@ -243,5 +243,162 @@
     "لا تحط شعار اللعبة أو اسمها على الصورة. Rockstar تحذف الصور اللي فيها شعارها، فخلّ الستايل بس بدون أي شعار. ولا ترفع صورة أحد غيرك بدون إذنه."
    ]
   ]
+ },
+ {
+  "slug": "gemini-live-translate",
+  "n": 4,
+  "date": "2026-12-07",
+  "icon": "globe",
+  "title": "ترجمة صوتية فورية بـ Gemini 4 Live Translate",
+  "short": "تكلم أي أحد بأكثر من 70 لغة، وهو يسمعك بلغته خلال ثانيتين. مجاني في Google Translate.",
+  "lead": "Google نزّلت Gemini 4 Live Translate في تطبيق Google Translate. تتكلم أنت عربي، واللي قدامك يسمعك بلغته في نفس اللحظة، ويرد عليك وتسمعه بالعربي. هنا الخطوات و5 طرق ذكية تستخدمه فيها.",
+  "tags": [
+   "أدوات AI",
+   "ترجمة",
+   "Gemini",
+   "مجاني"
+  ],
+  "team": [
+   [
+    "mic",
+    "تتكلم",
+    "عربي طبيعي"
+   ],
+   [
+    "globe",
+    "يترجم",
+    "أكثر من 70 لغة"
+   ],
+   [
+    "chat",
+    "يرد",
+    "وتسمعه بالعربي"
+   ]
+  ],
+  "needs": [
+   "تطبيق Google Translate محدّث على الجوال (Android أو iPhone).",
+   "سماعات (أي سماعات بلوتوث أو سلكية).",
+   "الميزة تنزل على الحسابات بالتدريج، فممكن تتأخر عندك كم يوم."
+  ],
+  "steps": [
+   [
+    "حدّث التطبيق",
+    "افتح المتجر وحدّث Google Translate."
+   ],
+   [
+    "شبّك سماعاتك",
+    "ركّب السماعات في جوالك."
+   ],
+   [
+    "اضغط Live Translate",
+    "من الشاشة الرئيسية في التطبيق."
+   ],
+   [
+    "اختر اللغتين",
+    "العربي ولغة الشخص اللي قدامك، وابدأ تتكلم."
+   ]
+  ],
+  "blocks": [
+   [
+    "✈️ في السفر",
+    "اسأل عن الطريق، اطلب أكل، أو فاوض على سعر في أي دولة بدون ما تعرف لغتهم."
+   ],
+   [
+    "🛠️ مع العامل أو السواق",
+    "اشرح له الشغل بالتفصيل بلغته، وتأكد إنه فهم عليك صح."
+   ],
+   [
+    "🤝 مع العملاء",
+    "رد على عميل ما يتكلم عربي في مكالمة أو وجه لوجه."
+   ],
+   [
+    "🏥 في المستشفى برا",
+    "اشرح الأعراض للدكتور بلغته وافهم كلامه بالعربي."
+   ],
+   [
+    "📚 تعلّم لغة",
+    "تكلم مع ناس من بلد ثاني وتعلّم منهم الكلمات وأنت تسولف."
+   ],
+   [
+    "⚠️ تنبيه",
+    "لا تعتمد عليه في الأوراق الرسمية والعقود، خذ مترجم معتمد."
+   ]
+  ]
+ },
+ {
+  "slug": "cinematic-collage",
+  "n": 5,
+  "date": "2026-12-07",
+  "icon": "image",
+  "title": "كولاج سينمائي لوجهك: البرومبت + 4 ألوان",
+  "short": "ترند TikTok: كولاج من 3 لقطات لوجهك (العيون، جانبية، الابتسامة) بإضاءة سينمائية.",
+  "lead": "الترند المنتشر في TikTok هالأسبوع: كولاج طولي من 3 لقطات لوجهك بإضاءة مثل الأفلام. تسويه بدقيقة من جوالك بـ ChatGPT أو Gemini. هنا البرومبت الأساسي بالأخضر و3 ألوان ثانية.",
+  "tags": [
+   "ترند AI",
+   "صور",
+   "ChatGPT",
+   "Gemini"
+  ],
+  "team": [
+   [
+    "image",
+    "صورتك",
+    "وجهك واضح وقدام"
+   ],
+   [
+    "chat",
+    "البرومبت",
+    "انسخه مثل ما هو"
+   ],
+   [
+    "sparkle",
+    "النتيجة",
+    "كولاج سينمائي"
+   ]
+  ],
+  "needs": [
+   "تطبيق ChatGPT أو Gemini (المجاني يكفي، بس عدد الصور محدود باليوم).",
+   "صورة واضحة لوجهك بإضاءة حلوة."
+  ],
+  "steps": [
+   [
+    "افتح التطبيق",
+    "ChatGPT أو Gemini."
+   ],
+   [
+    "ارفع صورتك",
+    "اضغط + وارفع صورة واضحة لوجهك."
+   ],
+   [
+    "الصق البرومبت",
+    "اختر اللون اللي تبيه وانسخ البرومبت."
+   ],
+   [
+    "عدّل لو تبي",
+    "قله: «خلّ الوجه أقرب لصورتي» أو غيّر اللون."
+   ]
+  ],
+  "blocks": [
+   [
+    "💚 الأخضر (الأساسي)",
+    "Make a vertical 9:16 three-panel cinematic collage of the person in this photo, panels stacked top to bottom with thin black gaps: (1) extreme close-up of one eye, (2) dramatic side profile, (3) close-up of the lower face with a slight confident smile. Moody cinematic green lighting, deep shadows, film grain, shallow depth of field, like a movie poster. Keep my exact face, facial features, beard, skin tone and clothing exactly the same. No text, no logos."
+   ],
+   [
+    "💛 الذهبي",
+    "Make a vertical 9:16 three-panel cinematic collage of the person in this photo, panels stacked top to bottom with thin black gaps: (1) extreme close-up of one eye, (2) dramatic side profile, (3) close-up of the lower face with a slight confident smile. Moody cinematic warm golden lighting, deep shadows, film grain, shallow depth of field, like a movie poster. Keep my exact face, facial features, beard, skin tone and clothing exactly the same. No text, no logos."
+   ],
+   [
+    "❤️ الأحمر",
+    "Make a vertical 9:16 three-panel cinematic collage of the person in this photo, panels stacked top to bottom with thin black gaps: (1) extreme close-up of one eye, (2) dramatic side profile, (3) close-up of the lower face with a slight confident smile. Moody cinematic deep red neon lighting, deep shadows, film grain, shallow depth of field, like a movie poster. Keep my exact face, facial features, beard, skin tone and clothing exactly the same. No text, no logos."
+   ],
+   [
+    "💙 الأزرق",
+    "Make a vertical 9:16 three-panel cinematic collage of the person in this photo, panels stacked top to bottom with thin black gaps: (1) extreme close-up of one eye, (2) dramatic side profile, (3) close-up of the lower face with a slight confident smile. Moody cinematic cold blue lighting, deep shadows, film grain, shallow depth of field, like a movie poster. Keep my exact face, facial features, beard, skin tone and clothing exactly the same. No text, no logos."
+   ],
+   [
+    "⚠️ تنبيه",
+    "ارفع صورتك أنت بس، ولا تستخدم صورة أحد ثاني بدون إذنه."
+   ]
+  ]
  }
 ]
