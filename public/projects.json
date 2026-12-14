@@ -1170,5 +1170,86 @@
     "الفيديو يطلع بدون صوت. راجع النصوص والأسعار قبل النشر، ولا تستخدم شعارات أو شخصيات أحد بدون إذن."
    ]
   ]
+ },
+ {
+  "slug": "cinema-animation",
+  "n": 16,
+  "date": "2026-12-15",
+  "icon": "video",
+  "title": "صورتك تصير مشهد فلم (Claude + Higgsfield)",
+  "short": "Claude يكتب لك برومبت سينمائي، وHiggsfield يحوّل صورتك لمشهد أنيميشن كأنه من فلم.",
+  "lead": "السر مو في الأداة، السر في البرومبت. خلّينا Claude يكتب برومبتات سينمائية (الإضاءة، حركة الكاميرا، تعابير الوجه)، وسوّينا صورة لسعد على كورنيش جدة، وبعدها حوّلناها في Higgsfield لمشهد أنيميشن: النجوم تنزل حوله وهو يطالع فوق ويبتسم. هنا البرومبتات كاملة وأجواء ثانية تجربها.",
+  "tags": [
+   "Claude",
+   "Higgsfield",
+   "أنيميشن",
+   "فيديو"
+  ],
+  "team": [
+   [
+    "chat",
+    "Claude",
+    "يكتب البرومبت السينمائي"
+   ],
+   [
+    "image",
+    "الصورة",
+    "Nano Banana 3"
+   ],
+   [
+    "video",
+    "الأنيميشن",
+    "Happy Wan · 5 ثواني"
+   ]
+  ],
+  "needs": [
+   "حساب Claude (claude.ai) لكتابة البرومبتات.",
+   "حساب Higgsfield (higgsfield.ai). فيه توليدات مجانية محدودة للحساب الجديد، وبعدها يحتاج رصيد.",
+   "صورتك أو صورة تولّدها."
+  ],
+  "steps": [
+   [
+    "اطلب البرومبت من Claude",
+    "انسخ طلبنا تحت وغيّر المكان والجو."
+   ],
+   [
+    "جهّز الصورة",
+    "ارفع صورتك في Higgsfield، أو ولّدها ببرومبت الصورة (Nano Banana 3)."
+   ],
+   [
+    "افتح Turn to video",
+    "من الصورة اضغط Turn to video، واختر موديل مثل Happy Wan."
+   ],
+   [
+    "الصق برومبت الفيديو",
+    "وخلّ المدة 5 ثواني، وشغّل التوليد المجاني إذا متاح."
+   ],
+   [
+    "نزّل الفيديو",
+    "من زر Download وانشره ريل أو ستوري."
+   ]
+  ],
+  "blocks": [
+   [
+    "🎬 اطلب من Claude",
+    "أبي أحوّل صورة شاب واقف على كورنيش جدة وقت الغروب لمشهد أنيميشن ساحر كأنه من فلم. اكتب لي برومبتين بالإنجليزي: 1) برومبت صورة واقعية للشاب (ثوب أبيض وشماغ) على البحر، عمودية 9:16. 2) برومبت فيديو سينمائي يحوّل الصورة لأنيميشن سحري: الإضاءة، وحركة الكاميرا، وتعابير الوجه. مدته 5 ثواني. خلهم قصيرين وجاهزين أنسخهم."
+   ],
+   [
+    "🖼️ برومبت الصورة",
+    "Photorealistic vertical portrait, 9:16. A young Saudi man in a crisp white thobe and red-and-white shemagh stands on the Jeddah Corniche at sunset, facing the Red Sea. Warm golden-hour light, soft sea breeze moving the shemagh, calm confident expression. Orange and pink sky, sun near the horizon, gentle waves. Shot on 85mm lens, shallow depth of field, natural skin texture, cinematic color grading, ultra-detailed, 8K."
+   ],
+   [
+    "✨ برومبت الأنيميشن",
+    "5-second cinematic shot. Transform the image into a magical animated film scene. Camera slowly orbits around the young man in a smooth 180° arc. The waves shimmer with glowing golden light, and tiny sparkling stars drift down around him. His expression shifts from calm to a gentle, awe-filled smile as he looks up at the falling stars. Warm sunset backlight with a glowing rim light on his thobe and shemagh, which flutter softly in the breeze. Dreamy, enchanting atmosphere, smooth motion, film-quality animation."
+   ],
+   [
+    "🌍 غيّر الجو",
+    "شتاء: replace the sunset with a snowy winter evening, soft snowflakes falling, cold blue light · صحراء: golden desert dunes at sunset, warm wind lifting sand, camels in the distance · ليل المدينة: Riyadh city lights at night, neon reflections, blue hour glow"
+   ],
+   [
+    "⚠️ تنبيه",
+    "لا تستخدم صور أحد بدون إذنه. التوليدات المجانية محدودة، وبعدها Higgsfield يحتاج رصيد."
+   ]
+  ]
  }
 ]
