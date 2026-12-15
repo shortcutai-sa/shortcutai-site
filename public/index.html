@@ -116,6 +116,7 @@ h2.sec{font-size:clamp(22px,3vw,30px);font-weight:800;margin:34px 0 16px}
 .bar b{font-size:16px}
 .copy{min-height:44px;padding:0 18px;border:0;border-radius:12px;background:var(--g);color:#fff;font-weight:700;white-space:nowrap}
 .copy.ok{background:#121513}
+.dl{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 0}.dlb{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:14px;background:var(--g);color:#fff;font-weight:800;text-decoration:none}
 pre{margin:0;padding:18px 20px;white-space:pre-wrap;font:15px/1.9 Alexandria,system-ui,sans-serif;max-height:420px;overflow:auto}
 </style>
 <section class="band" id="pv"></section>
@@ -172,6 +173,7 @@ function detail(p){
   ${p.team?.length?`<div class="team">${p.team.map(([k,n,d])=>`<div class="emp"><div class="ic">${svg(k)}</div><b>${esc(n)}</b><span>${esc(d)}</span></div>`).join('')}</div>`:''}
   ${p.needs?.length?`<div class="need"><h3>وش تحتاج</h3><ul>${p.needs.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}</div>
   <h2 class="sec">الخطوات</h2><ol class="steps">${(p.steps||[]).map(([t,d])=>`<li><div><b>${esc(t)}</b><span>${esc(d)}</span></div></li>`).join('')}</ol>
+  ${p.files?.length?`<div class="dl">${p.files.map(([t,u])=>`<a class="dlb" href="${esc(u)}" download>⬇ ${esc(t)}</a>`).join('')}</div>`:''}
   <h2 class="sec">انسخ وابدأ</h2>${(p.blocks||[]).map(([t,c],i)=>`<div class="code"><div class="bar"><b>${esc(t)}</b><button class="copy" data-i="${i}">نسخ</button></div><pre id="b${i}">${esc(c)}</pre></div>`).join('')}`;
 }
 function route(){
