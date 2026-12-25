@@ -2347,5 +2347,80 @@
     "files/brand-identity/brand-identity-prompts.md"
    ]
   ]
+ },
+ {
+  "slug": "goodbye-2026",
+  "n": 31,
+  "date": "2026-12-26",
+  "icon": "image",
+  "title": "ودّع 2026 بصورتك: 2027 طلعت من الجبل بـ Gemini",
+  "short": "برومبتين في Gemini ببلاش: صورة الغروب ورقم 2026 ضخم من الصخر، وبجملة وحدة يطلع الفجر ويصير 2027.",
+  "lead": "ترند Goodbye 2026, Welcome 2027 بالسعودي: جربناه على جبل طويق. البرومبت الأول يحط رقم 2026 من صخر الجبل مع الغروب، والثاني بنفس المحادثة يطيّح الرقم ويبني مكانه 2027 مع أول ضوء الفجر.",
+  "tags": [
+   "Gemini",
+   "صور",
+   "ترند",
+   "2027"
+  ],
+  "team": [
+   [
+    "image",
+    "الغروب",
+    "رقم 2026 من الصخر"
+   ],
+   [
+    "sparkle",
+    "جملة وحدة",
+    "2026 تطيح حجارة"
+   ],
+   [
+    "image",
+    "الفجر",
+    "وينبني 2027"
+   ],
+   [
+    "globe",
+    "مكانك",
+    "بحر، مزرعة، سطح"
+   ]
+  ],
+  "needs": [
+   "حساب Google (Gemini ببلاش).",
+   "المكان اللي تبيه، وصورتك إذا تبي تطلع فيها."
+  ],
+  "steps": [
+   [
+    "Create image",
+    "في gemini.google.com"
+   ],
+   [
+    "البرومبت الأول",
+    "الغروب ورقم 2026"
+   ],
+   [
+    "البرومبت الثاني",
+    "نفس المحادثة: الفجر و2027"
+   ],
+   [
+    "غيّر المكان",
+    "البحر أو المزرعة أو سطح بيتكم"
+   ]
+  ],
+  "blocks": [
+   [
+    "✍️ البرومبت الأول (الغروب و2026)",
+    "A cinematic vertical 9:16 photo: a young Saudi man in a white thobe and red shemagh standing on the edge of [the Tuwaiq escarpment near Riyadh], seen from behind, looking at the horizon. Behind him, a giant number \"2026\" carved from the same [sandstone as the cliff], as tall as a building. Golden sunset light, long shadows, warm desert haze, realistic, epic scale, no other text."
+   ],
+   [
+    "✍️ البرومبت الثاني (الفجر و2027)",
+    "نفس الصورة ونفس الشخص ونفس المكان بالضبط، بس الحين أول ضوء الفجر بلون أزرق وذهبي. رقم 2026 طاح وصار حجارة متكسرة تحت، وانبنى مكانه رقم 2027 ضخم من نفس صخر الجبل."
+   ]
+  ],
+  "files": [
+   [
+    "البرومبتين والأماكن (.md)",
+    "files/goodbye-2026/goodbye-2026-prompts.md"
+   ]
+  ]
  }
 ]
