@@ -47,8 +47,8 @@ header .cta{min-height:44px;padding:8px 20px;font-size:14.5px}
 .cap h1,.cap h2{text-shadow:0 4px 40px rgba(8,5,3,.7)}
 .cap p{color:var(--ink);text-shadow:0 1px 18px rgba(8,5,3,.95)}
 .mid{inset-inline:var(--pad);text-align:center}
-#c0{top:16.5%}
-#c0 h1{font-size:clamp(44px,min(8.4vw,14.5svh),136px)}
+#c0{top:15.5%}
+#c0 h1{font-size:clamp(44px,min(8.4vw,13.2svh),136px)}
 #c0 p{font-size:clamp(16px,1.35vw,20px);margin-top:.75em}
 #c0 .cta{position:absolute;top:calc(100% + 22px);left:50%;translate:-50% 0}
 .side{top:50%;width:min(46vw,680px)}
@@ -217,11 +217,10 @@ function rect(t) {
   const h = Math.max(H, W / R), w = h * R; return [(W - w) / 2, (H - h) / 2, w, h];
 }
 function draw(t) {
-  const x = t / 4 * (N - 1), i = Math.min(N - 2, Math.floor(x)), f = x - i, r = rect(t); cur = i;
+  const x = t / 4 * (N - 1), i = Math.round(x), r = rect(t); cur = i;
   for (let n = 0; n < 7; n++) { get(i + n); get(i - n); }
   const a = bmp.get(i) || (get(nearestBlob(i)), nearest(i)); if (!a) return;
   cx.setTransform(D, 0, 0, D, 0, 0); cx.globalAlpha = 1; cx.clearRect(0, 0, W, H); cx.drawImage(a, ...r);
-  const b = bmp.get(i + 1); if (b && f > .02 && bmp.get(i)) { cx.globalAlpha = f; cx.drawImage(b, ...r); }
   const k = Math.round(t), sharp = hi[k] && 1 - Math.abs(t - k) / .012; if (sharp > 0) { cx.globalAlpha = sharp; cx.drawImage(hi[k], ...r); }
   cx.globalAlpha = 1;
   if (phone) { const g = cx.createLinearGradient(0, r[1] - 1, 0, r[1] + r[3] * .34); g.addColorStop(0, '#080503'); g.addColorStop(1, 'rgba(8,5,3,0)'); cx.fillStyle = g; cx.fillRect(0, r[1] - 1, W, r[3] * .34); }
